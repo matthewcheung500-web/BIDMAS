@@ -1,0 +1,14 @@
+n1=42
+n2=6
+
+add=n1+n2
+print("addition of 2 numbers is "+str(add))
+
+sub=n1-n2
+print("subtraction of 2 numbers is "+str(sub))
+
+mul=n1*n2
+print("multiplication of 2 numbers is "+str(mul))
+
+div=n1/n2
+print("division of 2 numbers is "+str(div))
